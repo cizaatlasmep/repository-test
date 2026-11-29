@@ -90,6 +90,9 @@ export default function Footer({ onViewChange, onOpenInquiry, currentView = 'web
                 </a>
               </li>
             </ul>
+            <span className="mt-2 inline-block text-[10px] font-sans font-bold uppercase tracking-wider px-2.5 py-1 border border-accent-gold/40 text-accent-gold text-center">
+              Illinois BEP Certified MBE
+            </span>
           </div>
 
           {/* Column 3: Invest With Us */}
