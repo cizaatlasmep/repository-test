@@ -89,13 +89,22 @@ export const TEAM_DATA: TeamMember[] = [
 
 export const CERTIFICATIONS_DATA: CertificationItem[] = [
   {
-    title: 'Illinois BEP Certifications (MBE & VBE)',
-    status: 'Pending',
-    description: 'State of Illinois Business Enterprise Program certification as a Minority Business Enterprise (MBE) and Veteran Business Enterprise (VBE) is currently in final application stages.',
+    title: 'Illinois BEP Certified Minority Business Enterprise (MBE)',
+    status: 'Active',
+    description: 'Atlas MEP Group is certified as a Minority Business Enterprise (MBE) under the State of Illinois Business Enterprise Program (BEP), administered by the Illinois Commission on Equity & Inclusion (CEI). Certified July 2026.',
     details: [
-      'Unlocks Illinois mandate where 30% of total State contract dollars are reserved for BEP-certified firms.',
-      'Positions Atlas as a highly desirable sub-contracting partner on major general contracting bids.',
-      'Reciprocal benefits with City of Chicago, Cook County, CTA, METRA, PACE, and IDOT.'
+      'Eligible for BEP goals on State of Illinois contracts, where the State targets 30% of total contract dollars for BEP-certified firms.',
+      'Listed in the CEI BEP certified vendor directory, positioning Atlas as a preferred subcontracting partner on major general contracting bids.',
+      'Foundation for reciprocal certifications with City of Chicago, Cook County, CTA, METRA, PACE, and IDOT.'
+    ]
+  },
+  {
+    title: 'Illinois Veteran Business Enterprise (VBE)',
+    status: 'Pending',
+    description: 'State of Illinois Veteran Business Enterprise (VBE) certification is currently in the application stage.',
+    details: [
+      'Adds eligibility for State of Illinois veteran-owned business contracting goals.',
+      'Complements active BEP MBE certification on public bids.'
     ]
   },
   {
@@ -149,7 +158,7 @@ export const ROADMAP_DATA: RoadmapStep[] = [
     title: 'BEP State Certification & Local Reciprocity',
     timeline: 'Year 1–2 (Processing)',
     bulletPoints: [
-      'Secure formal IL BEP (MBE/VBE) certifications via Illinois Commission on Equity & Inclusion (CEI)',
+      'IL BEP MBE certification secured via Illinois Commission on Equity & Inclusion (CEI) — July 2026; VBE certification in progress',
       'Establish eligibility for Capitol Development Board (CDB) design & build contracts',
       'Obtain IL UCP (DBE) status for federally-funded transportation projects (IDOT, CTA, Metra, Pace)',
       'Activate reciprocal certifications with City of Chicago, Cook County, CTA, Metra, and Pace',
@@ -369,7 +378,7 @@ export const RISK_FACTORS_DATA: RiskFactor[] = [
   {
     title: 'Regulatory cert approvals not guaranteed',
     type: 'Risk',
-    description: 'Although highly qualified, MBE/VBE State BEP and Federal SBA 8(a) applications are currently pending formal government board review.'
+    description: 'Illinois BEP MBE certification is active (July 2026), but the State VBE and Federal SBA 8(a) applications are still pending formal government review.'
   },
   {
     title: 'Waterfall payout structural safety',
