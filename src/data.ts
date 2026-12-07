@@ -118,6 +118,16 @@ export const CERTIFICATIONS_DATA: CertificationItem[] = [
     ]
   },
   {
+    title: 'Illinois Department of Transportation (IDOT) Registered Subcontractor',
+    status: 'Active',
+    description: 'Atlas MEP Group is registered as a subcontractor with the Illinois Department of Transportation (IDOT), Registration No. 18590 (September 2026).',
+    details: [
+      'Qualifies Atlas to be listed as an MEP subcontractor on IDOT-let construction projects.',
+      'Supports teaming with prime contractors on state transportation facility work.',
+      'Pairs with active Illinois BEP MBE certification on IDOT solicitations.'
+    ]
+  },
+  {
     title: 'Federal SBA 8(a) & VOSB Certification',
     status: 'Pending',
     description: 'Enrolled in the SBA 8(a) Business Development pathway and the Veteran-Owned Small Business (VOSB) program for federal and VA contracting opportunities.',
